@@ -1,0 +1,43 @@
+{
+  "upstream": {
+    "recipe": {
+      "github": "local-inference-lab/hyperflare-blackwell-recipes",
+      "commit": "fb7d995491faaeeba725da2273ed972bd8aff211"
+    },
+    "engine": {
+      "github": "NVIDIA/hyperflare-inference",
+      "commit": "2b017b6ab705fb9efd0db31024afdda85f77294e"
+    },
+    "fi": {
+      "github": "local-inference-lab/flashinfer",
+      "commit": "99b0b71dd7c8280188570d60eb26527c5fb67bed"
+    }
+  },
+  "sha256": {
+    "patches/01-balanced50.patch": "5c9d4e0f67b1589758e21eccc4844f37ad3705e4cc7faf75f46a863971469c4b",
+    "patches/02-spark.patch": "6ff66aa9f83d788fc45da1a1e7672e8d6ec0c589cd00932c1bfd64b6ba319f27",
+    "measurements/gpu-tests.txt": "b05be54de9926081d413c2d46458e29f3148e8e48e7f51bf3f53df6a92c7887c"
+  },
+  "trees": {
+    "recipe": [
+      1375,
+      "54feb949fa7f3e935d2995643ce5787a57ba135eaa5ac0be636b2d9411a67c22"
+    ],
+    "engine": [
+      1948,
+      "cf6e95289412a311fbce6c3fa7d0dfdf181fc8abf25daddf6319655c8a8aff66"
+    ],
+    "balanced50": [
+      1388,
+      "33e3ca3ba9bb0f8bdf194b520864da8ee4708b4a32011a14a510a4e49ece09ed"
+    ],
+    "base": [
+      2252,
+      "7c858f3d2e00bbf82658c12ec1a5dddffed452f68b2d12f0f1efe6c66fb03cfb"
+    ],
+    "tuned": [
+      2309,
+      "bbcce475dc4732efbbb53b3efb7b65a34f48114e2d1844fffb6a825c14234669"
+    ]
+  }
+}

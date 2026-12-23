@@ -1,0 +1,18 @@
+{
+  "repo_id": "Avifenesh/NemoChonk-Flash-422B-A24B-Preview-Myron-MXFP4-Flare-TP2",
+  "revision": "2c001c46bae38eeb1a149ea6d376b091906c1be8",
+  "inventory_sha256": "7a93b0b36e5ef1145cb1cc5d468605cb57c2f10299c216350edb291407f28668",
+  "pack": {
+    "repo_id": "Avifenesh/NemoChonk-Flash-422B-A24B-Preview-Myron-MXFP4",
+    "revision": "2de9704f6d66491ec06ce11361c729661f55cfb1"
+  },
+  "native": {
+    "repo_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "revision": "5941d164b2d55751022d52304750b9878eafac29"
+  },
+  "converter": {
+    "github": "avifenesh/myron",
+    "commit": "4ce6fd87781ae6f39d2ab95a1d4f8734d2a7d3bf",
+    "percent": 50
+  }
+}

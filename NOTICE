@@ -1,0 +1,22 @@
+Mistral 5 Flash on two DGX Sparks
+Copyright 2026 Avi Fenesh
+
+The build scripts, measurement summaries and modifications in this repository
+are released under the Apache License 2.0. The patches identify each changed
+file. The first patch adds the compact TP2 layout and qualification tools.
+The second changes Hyperflare Recipes and the FlashInfer b12x kernels for GB10.
+
+Hyperflare Recipes and Hyperflare Inference
+Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright 2026 Flare community contributors
+See licenses/Hyperflare-LICENSE, licenses/Hyperflare-Recipes-NOTICE
+and licenses/Hyperflare-Engine-NOTICE.
+
+FlashInfer
+Copyright 2025-2026 NVIDIA
+Copyright 2023-2026 FlashInfer community
+See licenses/FlashInfer-LICENSE and licenses/FlashInfer-NOTICE.
+
+The model weights are distributed separately under the Mistral 5 Ecosystem
+Open-Weight License. See licenses/Mistral-LICENSE.md. No model weights,
+private keys or signed runtime cores are distributed in this Git repository.

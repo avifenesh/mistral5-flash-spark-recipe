@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# An empty context line in a unified diff is one space.
+patches/*.patch -text whitespace=-blank-at-eol
+quant/SHA256SUMS -text
+quant/checkpoint.json -text
+measurements/gpu-tests.txt -text
+licenses/* -text
