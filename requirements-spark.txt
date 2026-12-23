@@ -2,7 +2,7 @@ Jinja2==3.1.6
 MarkupSafe==3.0.4
 PyYAML==6.0.5
 Pygments==2.21.0
-accelerate==1.14.0
+accelerate==1.15.0
 annotated-doc==0.0.7
 annotated-types==0.8.0
 anyio==4.16.0
@@ -63,7 +63,7 @@ nvidia-nvshmem-cu13==3.4.5
 nvidia-nvtx==13.2.86
 nvidia-nvvm==13.2.86
 packaging==26.4
-pillow==12.3.0
+pillow==13.0.0
 pluggy==1.7.0
 portalocker==4.5.0
 protobuf==7.37.1
@@ -83,7 +83,7 @@ tabulate==0.10.0
 tiktoken==0.14.0
 tokenizers==0.23.2
 tqdm==4.70.2
-transformers==5.23.0
+transformers==5.25.0
 triton==3.8.0
 typer==0.29.5
 typing-inspection==0.4.5
